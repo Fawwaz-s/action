@@ -26,7 +26,7 @@ jobs:
       - name: Build and push Docker image
         uses: docker/build-push-action@v6
         with:
-          context: ./apps/express-app
-          file: ./apps/express-app/Dockerfile
+          context: ./action/apps/express-app
+          file: ./action/apps/express-app/Dockerfile
           push: true
           tags: ${{ secrets.DOCKER_USERNAME }}/action:latest
